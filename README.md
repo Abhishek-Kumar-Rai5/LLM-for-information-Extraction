@@ -1,19 +1,3 @@
-[![Build and Push Docker Image](https://github.com/KatherLab/LLMAnonymizer/actions/workflows/docker-image.yml/badge.svg)](https://github.com/KatherLab/LLMAnonymizer/actions/workflows/docker-image.yml)
-
-# LLM-AIx - Information Extraction & Anonymization
-
-> [!IMPORTANT]
-> Release of **LLMAIx-v2** - a new pipeline for managing your information extraction projects.
->
-> [Check it out!](https://github.com/KatherLab/llmaixweb)
-
-> [!CAUTION]
-> This tool is a prototype which is in active development and is still undergoing major changes. Please always check the results!
-> 
-> The containers including llama.cpp are outdated. Please use the api-only installation and use your own llama.cpp installation or any other OpenAI-compatible API!
->
-> **Use for research purposes only!**
-
 ![Information Extraction](static/ie_front_image.png)
 
 Web-based tool to extract structured information from medical reports, anonymize documents.
@@ -45,18 +29,6 @@ Web-based tool to extract structured information from medical reports, anonymize
 - Compare documents and calculate metrics using annotated pdf files as a ground truth ([Inception](https://inception-project.github.io/))
 
 ![Redaction View of the Tool. Side-by-side documents, left side original, right side redacted view](static/image_redaction_view.png)
-
-## Usage
-
-View one of the tutorials:
-
-[Information Extraction Tutorial](static/information_extraction.md)
-
-[Anonymizer Tutorial](static/anonymization.md)
-
-## Hardware Requirements
-
-[Hardware Requirements](static/hardware.md)
 
 
 ## Examples
@@ -180,18 +152,3 @@ To generate JSON Schemas for structured generation without having to install LLM
 ## Contributions
 
 Please open an issue or discussion if you have any question.Pull requests are welcome!
-
-## Citation
-
-This repository is part of this publication: [LLM-AIx: An open source pipeline for Information Extraction from unstructured medical text based on privacy pre-serving Large Language Models](https://doi.org/10.1101/2024.09.02.24312917)
-
-
-## License
-
-This project ships under the [AGPL-3.0](LICENSE) license.
-
-## Docker images: Llama CPP License
-
-The docker images include a pre-built version of [llama.cpp](https://github.com/ggerganov/llama.cpp), special thanks to all contributors!
-
-Please note the [MIT licence](https://github.com/ggerganov/llama.cpp/blob/master/LICENSE) of llama.cpp!
