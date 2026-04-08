@@ -1,3 +1,4 @@
+#### LLM for Information Extraction
 ![Information Extraction](static/ie_front_image.png)
 
 Web-based tool to extract structured information from medical reports, anonymize documents.
